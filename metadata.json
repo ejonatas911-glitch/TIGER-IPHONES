@@ -1,0 +1,6 @@
+{
+  "name": "Tiger iPhones",
+  "description": "Loja premium de iPhones novos e seminovos com catálogo interativo, filtros, carrinho de compras e finalização direta via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
